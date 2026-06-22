@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gowtham M — ECE Engineer & Frontend Developer</title>
+  <meta name="description" content="Portfolio of Gowtham M, Electronics & Communication Engineering student specializing in Frontend Development, IoT, Cloud Technologies, and AI/ML." />
+  <meta name="keywords" content="Gowtham M, Frontend Developer, ECE Engineer, IoT, React, Node.js, Cloud, Portfolio" />
+  <meta property="og:title" content="Gowtham M — Portfolio" />
+  <meta property="og:description" content="ECE Engineer & Frontend Developer | IoT | Cloud | React" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-canvas" id="bgCanvas"></div>
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-bracket">&lt;</span>GM<span class="logo-bracket">/&gt;</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Certs</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <div class="hero-avatar-wrapper">
+        <div class="avatar-ring ring-1"></div>
+        <div class="avatar-ring ring-2"></div>
+        <div class="avatar-ring ring-3"></div>
+        <img src="avatar.png" alt="Gowtham M" class="hero-avatar" id="heroAvatar" />
+        <div class="avatar-glow"></div>
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line">Gowtham</span>
+        <span class="name-line accent">M</span>
+      </h1>
+      <div class="hero-typewriter">
+        <span class="tw-prefix">I build </span>
+        <span class="tw-text" id="typewriterText"></span>
+        <span class="tw-cursor">|</span>
+      </div>
+      <p class="hero-tagline">
+        ECE Engineer · Frontend Developer · IoT Enthusiast · Cloud Learner
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="viewWorkBtn">
+          <span>View My Work</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary" id="contactBtn">
+          <span>Get In Touch</span>
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:gowthamrockey31@gmail.com" class="social-link" aria-label="Email" id="emailSocial">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+        <a href="https://github.com/Gowtham001-del" target="_blank" rel="noopener" class="social-link" aria-label="GitHub" id="githubSocial">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a href="tel:+919361598131" class="social-link" aria-label="Phone" id="phoneSocial">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-arrow">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / About</span>
+        <h2 class="section-title">Who <span class="accent">I Am</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card" id="aboutCard">
+          <div class="about-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <h3>Electronics & Code</h3>
+          <p>B.E. Electronics & Communication Engineering student at <strong>SNS College of Engineering</strong> with a minor in Frontend Development. Expected graduation 2026 with CGPA 7.11.</p>
+        </div>
+        <div class="about-card glass-card" id="aboutCard2">
+          <div class="about-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+          </div>
+          <h3>Full-Stack Mindset</h3>
+          <p>Proficient in building scalable web applications with <strong>React.js</strong> and <strong>Node.js</strong>, deploying on <strong>GCP &amp; Azure</strong> cloud infrastructure with CI/CD pipelines and RESTful APIs.</p>
+        </div>
+        <div class="about-card glass-card" id="aboutCard3">
+          <div class="about-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>IoT & Embedded Systems</h3>
+          <p>Hands-on with <strong>Arduino UNO</strong>, <strong>ESP32 NodeMCU</strong>, GSM modules, and RFID systems. Built real-world IoT solutions with cloud integration and remote monitoring.</p>
+        </div>
+        <div class="about-card glass-card" id="aboutCard4">
+          <div class="about-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Always Learning</h3>
+          <p>Passionate about <strong>cloud computing</strong>, stock market trading, and full-stack development. Speaks Tamil, English, and basic Japanese. Certified in Snowflake, Microsoft AI, and Salesforce.</p>
+        </div>
+      </div>
+      <div class="about-summary glass-card" id="aboutSummary">
+        <div class="quote-mark">"</div>
+        <p>Electronics and Communication Engineering student specializing in Frontend Development with hands-on experience in web development, AI/ML, cloud technologies, and embedded systems. Proficient in building scalable web applications, deploying on cloud infrastructure, and developing IoT solutions. Strong analytical and problem-solving skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 / Skills</span>
+        <h2 class="section-title">Tech <span class="accent">Arsenal</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category glass-card" id="skillWeb">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon web">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Web Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">HTML5</span>
+            <span class="skill-tag" data-level="85">CSS3</span>
+            <span class="skill-tag" data-level="80">JavaScript ES6+</span>
+            <span class="skill-tag" data-level="75">React.js</span>
+            <span class="skill-tag" data-level="70">Node.js</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" id="skillCloud">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon cloud">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+            </div>
+            <h3>Cloud Engineering</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="75">Google Cloud Platform</span>
+            <span class="skill-tag" data-level="65">Azure Fundamentals</span>
+            <span class="skill-tag" data-level="70">AWS</span>
+            <span class="skill-tag" data-level="60">CI/CD Pipelines</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" id="skillLang">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon lang">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+            </div>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="80">Python</span>
+            <span class="skill-tag" data-level="80">JavaScript</span>
+            <span class="skill-tag" data-level="65">C</span>
+            <span class="skill-tag" data-level="60">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" id="skillIot">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon iot">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>IoT & Embedded Systems</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="80">Arduino UNO</span>
+            <span class="skill-tag" data-level="80">ESP32 NodeMCU</span>
+            <span class="skill-tag" data-level="70">GSM Modules</span>
+            <span class="skill-tag" data-level="70">RFID</span>
+            <span class="skill-tag" data-level="65">Wireless Comm.</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" id="skillTools">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon tools">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Tools & Technologies</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="85">Git/GitHub</span>
+            <span class="skill-tag" data-level="80">VS Code</span>
+            <span class="skill-tag" data-level="70">Figma</span>
+            <span class="skill-tag" data-level="65">Canva</span>
+            <span class="skill-tag" data-level="75">Antigravity AI</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" id="skillLangs">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon ai">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Languages Spoken</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag native">Tamil (Native)</span>
+            <span class="skill-tag fluent">English (Fluent)</span>
+            <span class="skill-tag basic">Japanese (Basic)</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section experience-section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 / Experience</span>
+        <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" id="exp1">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">IoT Development Intern</h3>
+                <span class="timeline-company">Emglitz Technologies</span>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">June 2025</span>
+                <span class="timeline-duration">3 Weeks</span>
+              </div>
+            </div>
+            <ul class="timeline-points">
+              <li>Developed and deployed IoT projects using <strong>ESP32 NodeMCU</strong> with cloud data storage and real-time data visualization.</li>
+              <li>Implemented device-to-device communication and cloud integration for remote monitoring systems.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>ESP32</span><span>Cloud Integration</span><span>IoT Protocols</span><span>Real-time Data</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="exp2">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Embedded Systems Intern</h3>
+                <span class="timeline-company">Emglitz Technologies</span>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">Aug 2024</span>
+                <span class="timeline-duration">3 Weeks</span>
+              </div>
+            </div>
+            <ul class="timeline-points">
+              <li>Programmed <strong>Arduino UNO</strong> for sensor interfacing, GPIO, device control, and automation projects.</li>
+              <li>Gained practical knowledge of microcontroller architecture, hardware-software integration, and peripheral integration.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Arduino UNO</span><span>Sensors</span><span>GPIO</span><span>Microcontroller</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / Projects</span>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card glass-card" id="proj1">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon parking">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M9 8h4a2 2 0 0 1 0 4H9V8z"/></svg>
+            </div>
+            <span class="project-year">Jan 2025</span>
+          </div>
+          <h3 class="project-title">Smart Parking System</h3>
+          <p class="project-subtitle">RFID & Wireless Communication</p>
+          <p class="project-desc">Designed an IoT-based system for real-time parking availability using RFID for vehicle identification and ESP32 for wireless data transmission. Integrated online payment gateway for seamless parking fee transactions.</p>
+          <div class="project-tech">
+            <span>Arduino UNO</span>
+            <span>RFID Modules</span>
+            <span>ESP32</span>
+            <span>IoT Protocols</span>
+            <span>Cloud Integration</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-status active">
+              <span class="status-dot"></span>Completed
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card" id="proj2">
+          <div class="project-glow gas"></div>
+          <div class="project-header">
+            <div class="project-icon gas">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6l3 3-3 3v6"/><path d="M9 5L3 12l6 7"/><path d="M15 5l6 7-6 7"/></svg>
+            </div>
+            <span class="project-year">Jul 2024</span>
+          </div>
+          <h3 class="project-title">Gas Leakage Detection</h3>
+          <p class="project-subtitle">Automated Alert System</p>
+          <p class="project-desc">Built an embedded safety system with GSM module for real-time SMS alerts and automatic current cutoff to prevent fire hazards. Critical safety solution for industrial and residential use.</p>
+          <div class="project-tech">
+            <span>Gas Sensors</span>
+            <span>GSM Module</span>
+            <span>Microcontroller</span>
+            <span>Relay Systems</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-status active">
+              <span class="status-dot"></span>Completed
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card featured" id="proj3">
+          <div class="project-glow web"></div>
+          <div class="project-badge">Ongoing</div>
+          <div class="project-header">
+            <div class="project-icon web">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+            </div>
+            <span class="project-year">2024–Present</span>
+          </div>
+          <h3 class="project-title">Web Development Portfolio</h3>
+          <p class="project-subtitle">Full-Stack Applications</p>
+          <p class="project-desc">Building responsive applications with React.js and Node.js, deploying on AWS/GCP with CI/CD pipelines and RESTful API integrations. Continuously growing and iterating.</p>
+          <div class="project-tech">
+            <span>React.js</span>
+            <span>Node.js</span>
+            <span>AWS/GCP</span>
+            <span>CI/CD</span>
+            <span>RESTful APIs</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-status ongoing">
+              <span class="status-dot pulse"></span>In Progress
+            </div>
+            <a href="https://github.com/Gowtham001-del" target="_blank" rel="noopener" class="project-link" id="projGithubLink">
+              View on GitHub
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="section certs-section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 / Certifications</span>
+        <h2 class="section-title">Credentials & <span class="accent">Certifications</span></h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card glass-card" id="cert1">
+          <div class="cert-logo snowflake">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="2" x2="12" y2="22"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m2 12h20"/><path d="m14.83 9.17 4.24-4.24"/><path d="m4.93 19.07 4.24-4.24"/></svg>
+          </div>
+          <div class="cert-info">
+            <h3>SnowPro Associate</h3>
+            <span>Snowflake</span>
+          </div>
+          <div class="cert-badge">Certified</div>
+        </div>
+        <div class="cert-card glass-card" id="cert2">
+          <div class="cert-logo azure">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          </div>
+          <div class="cert-info">
+            <h3>AI-900</h3>
+            <span>Microsoft Azure</span>
+          </div>
+          <div class="cert-badge">Certified</div>
+        </div>
+        <div class="cert-card glass-card" id="cert3">
+          <div class="cert-logo salesforce">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="cert-info">
+            <h3>Agentforce Specialist</h3>
+            <span>Salesforce</span>
+          </div>
+          <div class="cert-badge">Certified</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section edu-section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">06 / Education</span>
+        <h2 class="section-title">Academic <span class="accent">Journey</span></h2>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card glass-card" id="edu1">
+          <div class="edu-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div class="edu-content">
+            <h3>B.E. Electronics & Communication Engineering</h3>
+            <p class="edu-minor">Minor: Frontend Development</p>
+            <p class="edu-school">SNS College of Engineering</p>
+            <div class="edu-meta">
+              <span class="edu-year">Expected 2026</span>
+              <span class="edu-grade">CGPA: 7.11</span>
+            </div>
+          </div>
+        </div>
+        <div class="edu-card glass-card" id="edu2">
+          <div class="edu-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <div class="edu-content">
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <p class="edu-minor">Science Stream</p>
+            <p class="edu-school">SRC Memorial Matric Higher Secondary School</p>
+            <div class="edu-meta">
+              <span class="edu-year">Completed</span>
+              <span class="edu-grade">71%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">07 / Contact</span>
+        <h2 class="section-title">Let's <span class="accent">Connect</span></h2>
+        <p class="section-subtitle">I'm open to internships, collaborations, and exciting opportunities.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info glass-card" id="contactInfo">
+          <h3>Get In Touch</h3>
+          <div class="contact-items">
+            <a href="mailto:gowthamrockey31@gmail.com" class="contact-item" id="contactEmail">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">gowthamrockey31@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+919361598131" class="contact-item" id="contactPhone">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91-9361598131</span>
+              </div>
+            </a>
+            <a href="https://github.com/Gowtham001-del" target="_blank" rel="noopener" class="contact-item" id="contactGithub">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/Gowtham001-del</span>
+              </div>
+            </a>
+            <div class="contact-item" id="contactLocation">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Coimbatore, Tamil Nadu</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper glass-card" id="contactForm">
+          <h3>Send a Message</h3>
+          <form class="contact-form" id="contactFormEl" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <input type="text" id="formName" class="form-input" placeholder="Your Name" required autocomplete="name" />
+              <label for="formName" class="form-label">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="formEmail" class="form-input" placeholder="Your Email" required autocomplete="email" />
+              <label for="formEmail" class="form-label">Your Email</label>
+            </div>
+            <div class="form-group">
+              <textarea id="formMessage" class="form-input form-textarea" placeholder="Your Message" required rows="4"></textarea>
+              <label for="formMessage" class="form-label">Your Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary full-width" id="formSubmitBtn">
+              <span>Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess" style="display:none;">
+            <div class="success-icon">✓</div>
+            <p>Message sent! I'll get back to you soon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>GM<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-tagline">Designed & Built by Gowtham M</p>
+      <p class="footer-copy">© 2025 Gowtham M · All rights reserved</p>
+      <p class="footer-decl">I hereby declare that all the details furnished above are true to the best of my knowledge.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
